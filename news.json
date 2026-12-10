@@ -1,15 +1,6 @@
 {
-  "last_updated": "2026.12.09 15:41 KST",
+  "last_updated": "2026.12.10 19:20 KST",
   "items": [
-    {
-      "title": "HJ중공업, 미 해군 함정 첫 MRO 사업 성공적 완료",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2dGk2QlBHVmRCQWtKRVRwSkRlU2tacFR3ZXNnQmpFMFpEUzIzWGdXa2tvOG9JbndTeHVRREdjU1VDa0h1S2pEY1ZJakdUUVFOWm5vT2E5Y1FpZF9kWmgwTl9MUFVGbFdh?oc=5",
-      "source": "전국매일신문",
-      "published": "2026.12.05",
-      "category": "MRO·방산",
-      "why": "HJ의 신성장 사업과 방산·정비 역량 확장을 이해하는 데 직접 연결돼.",
-      "interview_line": "최근 MRO 관련 흐름을 보면서, 신규 매출원뿐 아니라 실제 수주 이후의 원가·공정·수익성 관리가 전략기획에서 중요하다고 생각했습니다."
-    },
     {
       "title": "HJ중공업, 美 함정 MRO 발판으로 특수선 수출 추진…상선 대형화도 속도",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iTm50NkVDakdobjBJWEgxSGMyUlJmRXdBRW40RkJxZXRhbXBvS1VyUmI4anlEOUNBQnAyTDU2SnFwZEdCbFpvZWZMaExJMTBhX2VnaDZCbGxRTUh1UjlhVg?oc=5",
@@ -20,31 +11,40 @@
       "interview_line": "최근 MRO 관련 흐름을 보면서, 신규 매출원뿐 아니라 실제 수주 이후의 원가·공정·수익성 관리가 전략기획에서 중요하다고 생각했습니다."
     },
     {
-      "title": "HJ중공업, 친환경 컨테이너선 4척 ‘두 달 일찍’ 다 넘겼다",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnRmlObzRRZW1IeVlVX1NMZTFxbGxqM0FtZ3VIZDNIZWFYWTJsYmkyWld5dkRWMWptT1VtaC04Rmx6SUhUZE5aM3lFZmRYRTN4SmRHNlBn?oc=5",
-      "source": "매일경제",
-      "published": "2026.12.09",
+      "title": "HJ중공업, 친환경 컨테이너선 4척 인도 완료…최대 두 달 단축",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QeDVVQnZUZU1fX1NzelV5WDlPS3MyWWZ3UDgwRi1IOXZWNmV3T1lILWZ5WTl3VUtZSVFGNkZSaTdWRGZxLUdVakJOakxUZ3VsaU9vd1U1NFA2QU1SajktM1daTXRMYTBndktNVGVn?oc=5",
+      "source": "아시아투데이",
+      "published": "2026.12.10",
       "category": "수주·선박",
       "why": "수주잔고, 향후 매출 가시성, 공정·납기·수익성으로 이어지는 핵심 뉴스야.",
       "interview_line": "최근 수주 흐름을 관심 있게 보고 있습니다. 수주 규모 자체보다 향후 공정·원가·납기 관리로 계획한 수익성을 실제 이익으로 연결하는 것이 중요하다고 생각합니다."
     },
     {
-      "title": "HJ중공업, 7900TEU급 친환경 컨테이너선 2척 동시 명명",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sNlFLVFVnNGVYYmU4UlFKbjdpNFB6M2otTGNPeDJfU1BnclNqVDh2NDlhY09xYUYxUXN2NzNJYm92U0FTN3p0Uk9wVTVoM2l4d3NLT01zZFZaVy1iYVdyN09pelZLWFBwalBOVE5DNA?oc=5",
-      "source": "뉴스퀘스트",
-      "published": "2026.12.09",
+      "title": "HJ중공업, 친환경 컨테이너선 '코타 오네·코타 오사카' 명명식 가져",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sR0dOMzF1eGxySGQ0c0VMTmxxRS1LblJUcDhmbndnRzFwUXdyampEYXk4czhsYjVRSUNmQXNnN2VtT2psTXhZYm1IZzNZUXRVcjVLb0tJSUpSVlZUcDViYlR5SkV6RUhK?oc=5",
+      "source": "시사캐스트",
+      "published": "2026.12.10",
       "category": "수주·선박",
       "why": "수주잔고, 향후 매출 가시성, 공정·납기·수익성으로 이어지는 핵심 뉴스야.",
       "interview_line": "최근 수주 흐름을 관심 있게 보고 있습니다. 수주 규모 자체보다 향후 공정·원가·납기 관리로 계획한 수익성을 실제 이익으로 연결하는 것이 중요하다고 생각합니다."
     },
     {
-      "title": "[금융트렌드] 등락 폭 큰 HJ중공업... 9개월 영업이익은 지난해 2.3배 ‘버틸까, 던질까’",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2c1RhWnhTS2psWjI2bjJWNkJSazVsYVNzMExmV2g4SXFIaWdxZFlZSHAxZVNDRHdtRWEzejJBZFpocVhFMnFsei03RkZONWtMN3VTcElhbnBJUWNwZ2FUYXY2MEhqV0HSAWtBVV95cUxNVVZOMkFObGpUTmcta281dEsySUcxSzN3ay00R2VUNHlrN2F6QllJM2NSY3EyV3U5cm1HazQxU1BuQW5CQzlSbFpnYUVOUnRnZVhueGFleUU3MEdlM3p2b2pqSDkwbWhSWmtZVQ?oc=5",
-      "source": "핸드메이커",
-      "published": "2026.12.04",
-      "category": "실적·수익성",
-      "why": "영업이익률 개선 원인과 회사의 현재 경영상태를 설명할 때 바로 쓸 수 있어.",
-      "interview_line": "최근 실적을 보면서 단순 매출 증가보다 사업별 원가와 수익성 개선이 중요하다고 봤습니다. 전략기획에서는 계획 대비 실적 차이와 원인을 빠르게 파악하는 것이 필요하다고 생각합니다."
+      "title": "MRO 완수·영업익 8배···HJ중공업 질주에 한화오션 ‘입지 압박’",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mSUR4NkZONFp5c1QxczdVRzE1eUc5V1RXMUFHbHpSckNOdnczdDAwZTIwWUxTQXNneExXdHdsQWgxUS1zWnVwaEJGdUhyeEZMekxvR0RyOWpXQi13REt2ZUpHRzBEN0JlVEw3djFaTEtOTFnSAXdBVV95cUxOVDd1QndLWHdTSExDeTVNN0U5OTJfUnVlQXphbGJUUEdpMGJ5a195SktidnMxTXJwdWQxUDFGVXRVU0FMa1VIYXpQZGRzYmxOdGdpU2lubHpvZVlLWXo3WGc4LUtYUHVuMlczYmxrdlpyMDhBbnNzWQ?oc=5",
+      "source": "뉴스프리존",
+      "published": "2026.12.07",
+      "category": "MRO·방산",
+      "why": "HJ의 신성장 사업과 방산·정비 역량 확장을 이해하는 데 직접 연결돼.",
+      "interview_line": "최근 MRO 관련 흐름을 보면서, 신규 매출원뿐 아니라 실제 수주 이후의 원가·공정·수익성 관리가 전략기획에서 중요하다고 생각했습니다."
+    },
+    {
+      "title": "HJ중공업 2024년 수주 7900TEU급 컨선 4척 전량 인도",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuVlFqM1E3S0pwbEFKRHJlb2hpYm5nVmpkdG1rZmFwSEFkeDV3NUxQQi1IN0lPSnBzNjk1V2Jvc0dsaGJ4SGFnaUlzdkJVV1Jta0xBbHhuQXFicVlpRV9Kd3hsTDY2cFBvZGfSAW9BVV95cUxQT0RKRE9GUXdEZkpxMVpKSlpOT09iLWpaLU12cXBBLTBhNnZ4QlNJZ195Znp6b3NPWG9JYnZPakJGemtBSTF2bHZKcjhRbktPRllMLWJWTXBKSFh0RFRCY1dfOFc5dVkxbUxvaDNSM0E?oc=5",
+      "source": "머니투데이",
+      "published": "2026.12.09",
+      "category": "기타",
+      "why": "HJ와 조선산업의 최근 흐름을 이해하는 데 참고할 뉴스야.",
+      "interview_line": "최근 조선산업 변화를 꾸준히 보고 있으며, 회사의 실적과 실행과제에 어떤 영향을 주는지 연결해서 보려고 하고 있습니다."
     }
   ]
 }
